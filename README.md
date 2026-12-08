@@ -1,17 +1,12 @@
-# uts_project
-
-A new Flutter project.
-
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+File  README.md telah dibuat dan dikonfigurasi lengkap untuk proyek UTS Mobile Programming Anda.
+Ringkasan Isi  README.md:
+•
+👤 Identitas Mahasiswa: Tempat untuk mengisi Nama, NIM, dan Kelas.
+•
+🌟 Fitur Utama Aplikasi: Rincian fitur pada Halaman Beranda, Daftar & Filter Game, dan Halaman Detail Game.
+•
+📁 Struktur Proyek: Diagram folder & file proyek (lib/, assets/, test/, dll).
+•
+🚀 Cara Menjalankan: Panduan langkah demi langkah (flutter pub get, flutter analyze, flutter run).
+•
+🔧 Troubleshooting Sinkronisasi: Solusi praktis untuk sinkronisasi Android Studio.
