@@ -8,9 +8,9 @@ Aplikasi **Katalog Informasi Game** berbasis **Flutter** yang dibuat untuk memen
 
 | Informasi | Keterangan |
 | :--- | :--- |
-| **Nama** | [Toni Abiyu Daffa] |
-| **NIM** | [240605110163] |
-| **Kelas** | [E] |
+| **Nama** | Toni Abiyu Daffa |
+| **NIM** | 240605110163 |
+| **Kelas** | E |
 | **Mata Kuliah** | Mobile Programming (UTS) |
 
 ---
